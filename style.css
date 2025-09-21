@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffe6f0;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+nav {
+  background-color: #ffb6c1;
+  padding: 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+h1, h2 {
+  color: #cc3366;
+}
+
+.product {
+  margin: 20px auto;
+  width: 250px;
+  border: 2px solid #ffb6c1;
+  border-radius: 15px;
+  padding: 15px;
+  background: white;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
